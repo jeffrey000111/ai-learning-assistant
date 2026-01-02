@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env
+
+# Vector Database (Local)
+chroma_db/
+data/
+
+# OS
+.DS_Store
